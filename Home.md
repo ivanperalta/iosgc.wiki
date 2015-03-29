@@ -8,6 +8,22 @@ The first release use synch methods. You could improve easily with async mechani
 
 The goal of the project is evaluate the non-public integration specs from GARMIN
 
+## Steps
+
+Enable a GARMIN Connect session:
+
+- (BOOL) enableSessionWithUsername:(NSString *) theUsername withPassword:(NSString *) thePassword;
+
+Download the last activities reported in GARMIN Connect with:
+
+- (NSString *) downloadSessionsWithOffset:(NSInteger) theOffset andLimit:(NSInteger) theLimit;
+
+Use the activityId from the previous request to download the complete content of the session:
+
+- (NSString *) getSessionDetails:(NSString *) theSessionId;
+- (NSString *) getSessionTCX:(NSString *) theSessionId;
+- (NSString *) getSessionGPX:(NSString *) theSessionId;
+
 ## Acknowledgment
 
 The integration follow the principles explained on the great https://tapiriik.com/ software.
