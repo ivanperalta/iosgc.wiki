@@ -12,17 +12,17 @@ The goal of the project is evaluate the non-public integration specs from GARMIN
 
 Enable a GARMIN Connect session:
 
-- (BOOL) enableSessionWithUsername:(NSString *) theUsername withPassword:(NSString *) thePassword;
+`- (BOOL) enableSessionWithUsername:(NSString *) theUsername withPassword:(NSString *) thePassword;`
 
 Download the last activities reported in GARMIN Connect with:
 
-- (NSString *) downloadSessionsWithOffset:(NSInteger) theOffset andLimit:(NSInteger) theLimit;
+`- (NSString *) downloadSessionsWithOffset:(NSInteger) theOffset andLimit:(NSInteger) theLimit;`
 
 Use the activityId from the previous request to download the complete content of the session:
 
-- (NSString *) getSessionDetails:(NSString *) theSessionId;
-- (NSString *) getSessionTCX:(NSString *) theSessionId;
-- (NSString *) getSessionGPX:(NSString *) theSessionId;
+`- (NSString *) getSessionDetails:(NSString *) theSessionId;`
+`- (NSString *) getSessionTCX:(NSString *) theSessionId;`
+`- (NSString *) getSessionGPX:(NSString *) theSessionId;`
 
 ## Acknowledgment
 
